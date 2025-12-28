@@ -1,0 +1,63 @@
+STUDENT REPORT
+==============
+
+Roll No      : 1
+Name         : Sri Varshini G
+Department   : IT
+Year Joining : 2025
+Marks        : 99 100 98 97 100 
+Average      : 98.80
+Grade        : S
+DOB          : 17 08 2007
+Days Absent  : 8
+--------------------------------------------
+Roll No      : 2
+Name         : Shakina Mariyam M
+Department   : CSE
+Year Joining : 2025
+Marks        : 43 89 39 100 50 
+Average      : 64.20
+Grade        : C
+DOB          : 04 02 2008
+Days Absent  : 2
+--------------------------------------------
+Roll No      : 3
+Name         : Nevetha K
+Department   : IT
+Year Joining : 2024
+Marks        : 100 28 14 94 50 
+Average      : 57.20
+Grade        : D
+DOB          : 25 07 2006
+Days Absent  : 17
+--------------------------------------------
+Roll No      : 4
+Name         : Nivetha S B
+Department   : CSE
+Year Joining : 2024
+Marks        : 10 100 98 99 50 
+Average      : 71.40
+Grade        : B
+DOB          : 20 05 2006
+Days Absent  : 17
+--------------------------------------------
+Roll No      : 5
+Name         : Vaishnavi V
+Department   : IT
+Year Joining : 2025
+Marks        : 100 98 97 89 94 
+Average      : 95.60
+Grade        : S
+DOB          : 20 01 2008
+Days Absent  : 1
+--------------------------------------------
+Roll No      : 6
+Name         : Tharunika R S
+Department   : CSE
+Year Joining : 2025
+Marks        : 24 85 34 40 50 
+Average      : 46.60
+Grade        : F
+DOB          : 02 10 2008
+Days Absent  : 16
+--------------------------------------------
